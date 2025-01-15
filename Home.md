@@ -15,4 +15,3 @@ Bienvenido a la sección de demos de **Speech recognition in Browser**. Aquí en
 
 ---
 
-Si tienes alguna pregunta o sugerencia, no dudes en abrir un **issue** en este repositorio.
