@@ -4,6 +4,9 @@ Bienvenido a la sección de demos de **Speech recognition in Browser**. Aquí en
 
 ## Lista de Demos
 
+4. [Componentes de Realidad Virtual - Versión 3](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_componentes_3.html)  
+   Mejoramos la version 2 de la demo de componentes de realidad virtual, con características adicionales y ajustes en donde el trabajo se ve dividido en deteccion y transcripcion, muestra en pantalla, deteccion de comandos y ademas el componente que maneja comandos tiene entradas de datos.
+
 3. [Componentes de Realidad Virtual - Versión 2](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_componentes_2.html)  
    Una iteración mejorada de la demo de componentes de realidad virtual, con características adicionales y ajustes en donde el trabajo se ve dividido en deteccion y transcripcion, muestra en pantalla, deteccion de comandos.
 
@@ -12,6 +15,7 @@ Bienvenido a la sección de demos de **Speech recognition in Browser**. Aquí en
 
 1. [Demo de Realidad Virtual sin componentes](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_demo.html)  
    Una demostración interactiva que muestra las capacidades de detección en un entorno de realidad virtual pero sin uso de componentes creados de A-Frame.
+
 
 
 
