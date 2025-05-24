@@ -1,24 +1,56 @@
-# Demos de Speech recognition in Browser
+> 💡 SpeechRecognition_in_Browser
+Es un proyecto que detecta la voz para gestionar comandos de voz producidos por el usuario en aplicaciones de realidad virtual o en un navegador
 
-Bienvenido a la sección de demos de **Speech recognition in Browser**. Aquí encontrarás enlaces a las diferentes demostraciones disponibles para explorar las funcionalidades del proyecto.
+# Registro de Sprints del Proyecto
 
-## Lista de Demos
+Este repositorio contiene el avance progresivo del proyecto, documentado por medio de sprints. A continuación se detalla el objetivo principal de cada sprint completado:
 
-4. [Componentes de Realidad Virtual - Versión 3](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_componentes_3.html)  
-   Mejoramos la version 2 de la demo de componentes de realidad virtual, con características adicionales y ajustes en donde el trabajo se ve dividido en deteccion y transcripcion, muestra en pantalla, deteccion de comandos y ademas el componente que maneja comandos tiene entradas de datos.
+---
 
-3. [Componentes de Realidad Virtual - Versión 2](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_componentes_2.html)  
-   Una iteración mejorada de la demo de componentes de realidad virtual, con características adicionales y ajustes en donde el trabajo se ve dividido en deteccion y transcripcion, muestra en pantalla, deteccion de comandos.
+### [✅ Sprint 2](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint2)  
 
-2. [Componentes de Realidad Virtual - Versión 1](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_components.html)  
-   Esta demo presenta una colección de componentes diseñados para entornos de realidad virtual pero con una funcionalidad no completamente dividida.
-
-1. [Demo de Realidad Virtual sin componentes](https://r4cc00n.github.io/SpeechRecognition_in_Browser/SpeechRecognition_JS/htmls/vr_demo.html)  
-   Una demostración interactiva que muestra las capacidades de detección en un entorno de realidad virtual pero sin uso de componentes creados de A-Frame.
-
-
-
+**Desarrollo e investigación de reconocimiento de voz. Con aplicacion en 3 demos con diferentes modos.**
 
 
 ---
 
+### [✅ Sprint 3](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint3)  
+**Desarrollo de la primera demo sobre funcionamiento de A-FRAME.**
+
+---
+
+### [✅ Sprint 4](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint4)  
+**Creación de objetos de A-FRAME simples.**
+
+---
+
+### [✅ Sprint 5](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint5)   
+**Creación de componentes para A-FRAME y reestructuración de código.**
+
+---
+
+### [✅ Sprint 6](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint6)    
+**Creación de funcionalidades para componentes.**
+
+---
+
+### [✅ Sprint 7](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint7)  
+**Intento de integración con gafas VR/AR.**
+
+---
+
+### [✅ Sprint 8](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint8)   
+**Aumento de comandos para la funcionalidad del proyecto.**
+
+---
+
+### [✅ Sprint 9](https://r4cc00n.github.io/SpeechRecognition_in_Browser/Sprint9)  
+**Creación de servidor propio para peticiones de transcripción.**
+
+---
+
+Cada sprint representa un paso clave hacia la construcción de un entorno interactivo en VR/AR controlado por voz, utilizando tecnologías como **A-FRAME**, **WebSockets** y reconocimiento de voz en tiempo real.
+
+---
+
+> 💡 Para más detalles técnicos, revisa los commits o carpetas correspondientes a cada sprint.
